@@ -1,0 +1,10 @@
+target/
+Cargo.lock
+*.pdb
+*.log
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+Thumbs.db
